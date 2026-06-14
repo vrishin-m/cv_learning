@@ -1,0 +1,1 @@
+this is a repo where i make mini projects while learning about computer vision!
